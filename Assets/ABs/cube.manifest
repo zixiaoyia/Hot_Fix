@@ -1,0 +1,36 @@
+ManifestFileVersion: 0
+CRC: 1756874094
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: a6d9da5590f0a68b74be2fcf7d3abf76
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 510558609b2617410d66fd393cddd241
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: a6d9da5590f0a68b74be2fcf7d3abf76
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 54
+  Script: {instanceID: 0}
+- Class: 65
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Resources/Cube.prefab
+Dependencies: []
